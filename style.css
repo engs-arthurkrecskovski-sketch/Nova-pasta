@@ -1,0 +1,54 @@
+*{
+margin: 15px;
+}
+
+
+p{
+color :blueviolet;
+}
+
+
+#titulo-principal {
+    color:rgb(98, 0, 255);
+    font-size: 40px;
+}
+
+
+.destaque{
+    background-color: rgb(255, 255, 255);
+}
+
+div p{
+color: brown;
+}
+
+
+div > p{
+color:blue ;
+}
+
+
+input[type="text"]{
+    border : 2 px solid rgb(92, 17, 190);
+}
+
+
+li:first-child{
+    color :rgba(55, 8, 135, 0.534);
+}
+
+
+p::first-letter{
+    font-size : 25px;
+}
+
+ul{
+    margin: 5px;
+
+
+li{ background-color: chartreuse;
+    &:hover{
+        background-color: aqua;}
+}
+
+    }
